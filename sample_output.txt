@@ -1,0 +1,28 @@
+TEST 1:
+Enter a Yoga Pose Name: adhomukhaasana
+
+Pose Difficulty Analysis:
+(['adho', 'mukha', 'asana'], np.float64(0.27), 'Beginner')
+
+Cool Down Suggestion:
+
+Completed: adhomukhaasana ( Beginner )
+AI Recommendation: Continue your yoga flow
+
+Pose Meaning Breakdown: Downward + Face + Pose
+AI Calculated Impact: [0.23 0.23 0.43 0.27]
+Difficulty: Beginner
+TEST 2:
+Enter a Yoga Pose Name: utthitadahurasna
+
+Pose Difficulty Analysis:
+(['utthita'], np.float64(0.7), 'Advanced')
+
+Cool Down Suggestion:
+
+Completed: utthitadahurasna ( Advanced )
+AI Recommendation: Follow with Asana Asana (Pose Pose)
+
+Pose Meaning Breakdown: Extended
+AI Calculated Impact: [0.8 0.7 0.6 0.7]
+Difficulty: Intermediate
